@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Diri</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(to bottom, #001d3d, #003566);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* CONTAINER */
+.container{
+    max-width: 1000px;
+    margin: 60px auto;
+    background: rgba(0,0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 40px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0,0.5)
+    position:relative;
+    z-index:2;
+}
+
+/* TITLE */
+.title{
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    color: #90e0ef;
+}
+
+/* HERO SECTION */
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero img{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00b4d8;
+}
+
+.info h1{
+    font-size: 35px;
+    margin-bottom: 10px;
+    color: #caf0f8;
+}
+
+.info p{
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #e0fbfc;
+}
+
+.instagram{
+    display: inline-block;
+    padding: 8px 18px;
+    background: #0077b6;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.instagram:hover{
+    background: #00b4d8;
+}
+
+/* MOTTO */
+.motto{
+    margin-top: 30px;
+    padding: 15px;
+    border-left: 4px solid #00b4d8;
+    font-style: italic;
+    color: #90e0ef;
+}
+
+/* FOOTER */
+footer{
+    margin-top: 40px;
+    text-align: center;
+    padding: 15px;
+    background: #001233;
+    border-radius: 15px;
+    color: #90e0ef;
+}
+
+/* WAVES */
+.wave{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 200%;
+    height: 150px;
+    background: url('https://i.ibb.co/wrJtGZz/wave.png')repeat-x;
+    background-size: 1000px 150px;
+    animation: wave 15s linear infinite;
+    opacity: 0.5;
+}
+
+.wave2{
+    bottom: 10px;
+    animation: wave-reverse 20s linear infinite;
+    opacity: 0.3;
+}
+
+@keyframes wave{
+    0%{ transform: translateX(0); }
+    100%{ transform: translateX(-1000px); }
+}
+
+@keyframes wave-reverse{
+    0%{ transform: translateX(-1000px); }
+    100%{ transform: translateX(0); }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="title">BIODATA DIRI</div>
+
+    <div class="hero">
+        <img src="ila.jpg.jpeg" alt="Foto Diri">
+
+        <div class="info">
+            <h1>Nur Fadhilah Imaniyah</h1>
+
+            <p>
+                Halo, saya Ila si Penyuka Biru. Saya adalah mahasiswi program studi Terapi Gigi Fakultas Vokasi Universitas Hasanuddin.
+                Saya adalah anak pertama dari empat bersaudara dan dari sanalah sikap tanggung jawab serta disiplin itu tumbuh.
+                Menyukai segala hal berbau sastra menjadikan membaca & menulis sebagai kebutuhan sehari-hari saya. 
+                Bagi saya, beberapa orang merangkai kata agar tidak melupakan momen-momen berarti di kehidupan ini. Dan saya adalah salah satu dari mereka.
+            </p>
+
+            <a href="https://www.instagram.com/ilarztyhx?igsh=NDZ0NWwxcHNydTE3"target="_blank" class="Instagram">🌊 My Instagram</a>
+
+            <div class="motto">
+                "Everything you lose creates space for everything you need"
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        Alamat : Jl. Politeknik No. 146, Tamalanrea Indah, Kota Makassar
+    </footer>
+
+</div>
+
+<!-- WAVES -->
+ <div class="wave"></div>
+ <div class="wave wave2"></div>
+
+</body>
+</html>
